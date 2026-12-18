@@ -1,5 +1,5 @@
 # Setup
-title: Leonardo Ripple
+title: Leonardo Maan
 description: Currently persuing bachelors degree in Huazhong University of Science and Technology
 url: https://leonardoripple127.github.io
 avatar: /my_profile.jpg
@@ -29,7 +29,7 @@ exclude:
 
 # Optimize Jekyl SEO Tag
 twitter:
-  username: Leonardo Ripple
+  username: Leonardo Maan
   card: summary
 logo: logo.png
 social:
@@ -54,6 +54,6 @@ sass:
 
 # Specify the author for blog posts
 author:
-  name: Leonardo Ripple
+  name: Leonardo Maan
   url: https://github.com/LeonardoRipple127/
-  email: leonardoripple0128@gmail.com
+  email: leonardoripple127@gmail.com
