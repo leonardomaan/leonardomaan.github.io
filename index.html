@@ -3,51 +3,42 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#080808">
-  <meta name="description" content="Leonardo Maan — Tianjin University. Brain-computer interfaces, neural engineering and intelligent systems.">
+  <meta name="description" content="Leonardo Maan — Tianjin University.">
+  <meta name="color-scheme" content="dark">
   <title>Leonardo Maan</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="assets/styles.css">
+  <link rel="stylesheet" href="./assets/styles.css">
 </head>
 <body>
-  <header class="topbar">
-    <a class="wordmark" href="/">LEONARDO MAAN<span>.</span></a>
-    <nav><a href="#about">About</a><a href="#interests">Interests</a><a href="#contact">Contact</a></nav>
+  <header class="site-header">
+    <nav class="nav container" aria-label="Main navigation">
+      <a class="brand" href="./index.html">Leonardo Maan</a>
+      <div class="nav-links">
+        <a href="./index.html" aria-current="page">About</a>
+        <a href="./portfolio/index.html">Portfolio</a>
+      </div>
+    </nav>
   </header>
-  <main>
-    <section class="hero" id="about">
-      <div class="portrait-wrap">
-        <img class="portrait" src="assets/leonardo-maan.jpg" alt="Portrait of Leonardo Maan">
-      </div>
-      <div class="intro">
-        <p class="kicker">PERSONAL WEBSITE</p>
-        <h1>Leonardo<br>Maan<span>.</span></h1>
-        <p class="subtitle">Tianjin University</p>
-        <p class="summary">Exploring the intersection of brain-computer interfaces, neural engineering, deep learning, and intelligent systems.</p>
-        <div class="links">
-          <a href="https://github.com/LeonardoRipple127" target="_blank" rel="noreferrer">GitHub <span>↗</span></a>
-          <a href="mailto:leonardoripple127@gmail.com">Email <span>↗</span></a>
-        </div>
+  <main class="container">
+    <section class="profile" aria-labelledby="name">
+      <img class="selfie" src="./assets/leonardo-maan.webp" alt="Portrait of Leonardo Maan" width="1191" height="1321">
+      <div class="info">
+        <h1 id="name">Leonardo Maan</h1>
+        <p class="affiliation">Tianjin University</p>
+
       </div>
     </section>
-    <section class="section" id="interests">
-      <p class="kicker">01 / RESEARCH INTERESTS</p>
-      <div class="interest-list">
-        <div><span>01</span><h2>Brain-Computer Interfaces</h2><p>EEG signal processing, neural decoding, and learning-based BCI.</p></div>
-        <div><span>02</span><h2>Inter-brain Coupling</h2><p>EEG hyperscanning, inter-brain synchrony, and collaborative cognition.</p></div>
-        <div><span>03</span><h2>Deep Learning for EEG</h2><p>Neural representation learning, temporal modeling, and interpretable AI.</p></div>
-        <div><span>04</span><h2>Neural Engineering</h2><p>Multimodal sensing and intelligent human-machine interaction.</p></div>
+    <section class="content" aria-labelledby="about">
+      <h2 id="about">About Me</h2>
+      <p>I am at Tianjin University.</p>
+      <div class="social-links">
+        <a href="mailto:leonardoripple127@gmail.com">Email <span aria-hidden="true">↗</span></a>
+        <a href="https://github.com/LeonardoRipple127">GitHub <span aria-hidden="true">↗</span></a>
       </div>
-    </section>
-    <section class="contact" id="contact">
-      <p class="kicker">02 / GET IN TOUCH</p>
-      <h2>Have a project<br>in mind?</h2>
-      <a class="contact-link" href="mailto:leonardoripple127@gmail.com">leonardoripple127@gmail.com <span>↗</span></a>
     </section>
   </main>
-  <footer><span>© <span id="year"></span> Leonardo Maan</span><span>Designed with simplicity.</span></footer>
-  <script>document.getElementById("year").textContent = new Date().getFullYear();</script>
+  <footer class="container site-footer">
+    <small>© Leonardo Maan</small>
+  </footer>
 </body>
 </html>
+
